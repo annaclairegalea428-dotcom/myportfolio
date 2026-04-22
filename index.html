@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anna Claire Galea - Portfolio</title>
+    <link rel="stylesheet" href="portfolio-styles.css">
+</head>
+<body>
+    <!-- PORTFOLIO WRAPPER -->
+    <div class="portfolio-wrapper">
+        
+        <!-- LOGO HEADER -->
+        <header class="logo-header">
+            <h1 class="logo">ACG</h1>
+        </header>
+
+        <!-- MAIN LAYOUT -->
+        <div class="main-layout">
+            
+            <!-- SIDEBAR NAVIGATION -->
+            <nav class="sidebar-nav">
+                <h2>Navigation</h2>
+                <ul>
+                    <li><button onclick="scrollToSection('home')">Home</button></li>
+                    <li><button onclick="scrollToSection('about')">About</button></li>
+                    <li><button onclick="scrollToSection('skills')">Skills</button></li>
+                    <li><button onclick="scrollToSection('projects')">Projects</button></li>
+                    <li><button onclick="scrollToSection('contact')">Contact</button></li>
+                </ul>
+            </nav>
+
+            <!-- MAIN CONTENT AREA -->
+            <main class="main-content">
+                
+                <!-- HEADER/BANNER -->
+                <section class="banner" id="home">
+                    <img src="profile.png" alt="Anna Claire Galea" class="profile-photo">
+                    <h1 class="main-title">Anna Claire Galea</h1>
+                    <p class="subtitle">Web Developer & Creative Designer</p>
+                </section>
+
+                <!-- BODY AREA -->
+                <div class="body-area">
+                    
+                    <!-- About Section -->
+                    <section id="about" class="content-section">
+                        <h2>About Me</h2>
+                        <p>
+                            Hi! I'm Anna Claire Galea, a passionate web developer dedicated to 
+                            creating beautiful and functional websites. I love turning ideas into 
+                            reality through clean code and thoughtful design.
+                        </p>
+                    </section>
+
+                    <!-- Skills Section -->
+                    <section id="skills" class="content-section">
+                        <h2>My Skills</h2>
+                        <div class="skills-container">
+                            <div class="skill-item">HTML</div>
+                            <div class="skill-item">CSS</div>
+                            <div class="skill-item">JavaScript</div>
+                        </div>
+                    </section>
+
+                    <!-- Projects Section -->
+                    <section id="projects" class="content-section">
+                        <h2>My Projects</h2>
+                        <div class="project-grid">
+                            <div class="project-item">
+                                <h3>Personal Portfolio</h3>
+                                <p>A modern portfolio website showcasing my work and skills.</p>
+                            </div>
+                            <div class="project-item">
+                                <h3>E-Commerce Platform</h3>
+                                <p>Online shopping site with cart and checkout functionality.</p>
+                            </div>
+                            <div class="project-item">
+                                <h3>Weather App</h3>
+                                <p>Real-time weather application with location search.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Contact Section -->
+                    <section id="contact" class="content-section">
+                        <h2>Get In Touch</h2>
+                        <p>I'd love to hear from you! Click below to connect.</p>
+                        <button class="contact-btn" onclick="handleContact()">Contact Me</button>
+                    </section>
+                    
+                </div>
+            </main>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <p>© 2024 Anna Claire Galea | All Rights Reserved</p>
+        </footer>
+        
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="portfolio-script.js"></script>
+</body>
+</html>
+
